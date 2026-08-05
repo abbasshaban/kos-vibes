@@ -1,0 +1,16 @@
+# File: assets/uploads/.htaccess
+# Prevent direct access to uploads
+
+Options -Indexes
+
+# Deny access to PHP files in uploads
+<FilesMatch "\.(php|phtml|php3|php4|php5|phps)$">
+    Order allow,deny
+    Deny from all
+</FilesMatch>
+
+# Allow image files
+<FilesMatch "\.(jpg|jpeg|png|gif|webp|svg|mp4|webm|ogg|mov|avi|wmv|flv|pdf|doc|docx|xls|xlsx|txt|zip|rar|7z)$">
+    Order allow,deny
+    Allow from all
+</FilesMatch>

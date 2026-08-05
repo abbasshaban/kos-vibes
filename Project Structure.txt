@@ -1,0 +1,119 @@
+kos-vibes/
+├── assets/
+│   ├── css/
+│   │   ├── style.css
+│   │   ├── dark-mode.css
+│   │   └── responsive.css
+│   ├── js/
+│   │   ├── main.js
+│   │   ├── auth.js
+│   │   ├── feed.js
+│   │   ├── chat.js
+│   │   ├── stories.js
+│   │   ├── reels.js
+│   │   ├── marketplace.js
+│   │   ├── groups.js
+│   │   ├── notifications.js
+│   │   └── admin.js
+│   ├── images/
+│   │   ├── avatars/
+│   │   ├── posts/
+│   │   ├── covers/
+│   │   └── default/
+│   ├── uploads/
+│   │   ├── profiles/
+│   │   ├── posts/
+│   │   ├── stories/
+│   │   ├── reels/
+│   │   └── marketplace/
+│   └── vendor/
+├── config/
+│   ├── database.php
+│   ├── config.php
+│   ├── session.php
+│   └── security.php
+├── includes/
+│   ├── header.php
+│   ├── footer.php
+│   ├── navbar.php
+│   ├── functions.php
+│   └── validation.php
+├── controllers/
+│   ├── AuthController.php
+│   ├── UserController.php
+│   ├── PostController.php
+│   ├── CommentController.php
+│   ├── ChatController.php
+│   ├── GroupController.php
+│   ├── StoryController.php
+│   ├── ReelController.php
+│   ├── MarketplaceController.php
+│   ├── NotificationController.php
+│   ├── SearchController.php
+│   └── AdminController.php
+├── models/
+│   ├── User.php
+│   ├── Post.php
+│   ├── Comment.php
+│   ├── Chat.php
+│   ├── Group.php
+│   ├── Story.php
+│   ├── Reel.php
+│   ├── Product.php
+│   ├── Notification.php
+│   └── Database.php
+├── views/
+│   ├── auth/
+│   │   ├── login.php
+│   │   ├── register.php
+│   │   ├── forgot-password.php
+│   │   └── reset-password.php
+│   ├── feed/
+│   │   ├── index.php
+│   │   ├── create-post.php
+│   │   └── post-details.php
+│   ├── profile/
+│   │   ├── index.php
+│   │   ├── edit.php
+│   │   └── settings.php
+│   ├── messages/
+│   │   ├── index.php
+│   │   └── chat.php
+│   ├── groups/
+│   │   ├── index.php
+│   │   ├── create.php
+│   │   └── group.php
+│   ├── marketplace/
+│   │   ├── index.php
+│   │   ├── product.php
+│   │   └── create-listing.php
+│   ├── stories/
+│   │   ├── index.php
+│   │   └── view.php
+│   ├── reels/
+│   │   ├── index.php
+│   │   └── upload.php
+│   └── admin/
+│       ├── dashboard.php
+│       ├── users.php
+│       ├── posts.php
+│       └── settings.php
+├── api/
+│   ├── auth.php
+│   ├── posts.php
+│   ├── comments.php
+│   ├── chat.php
+│   ├── groups.php
+│   ├── stories.php
+│   ├── reels.php
+│   ├── marketplace.php
+│   ├── notifications.php
+│   └── search.php
+├── database/
+│   ├── schema.sql
+│   └── sample-data.sql
+├── logs/
+├── cache/
+├── index.php
+├── .htaccess
+└── README.md
